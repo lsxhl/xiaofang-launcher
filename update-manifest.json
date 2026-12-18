@@ -1,7 +1,7 @@
 {
   "stable": {
     "version": "0.1.1",
-    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/latest",
+    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v0.1.1/xiaofang-launcher-0.1.1-win10-x64.zip",
     "notes": "小方块启动器 0.1.1 正式版：版本、账号、模组、实例一站式管理，内置极光圣剑等自研内容。",
     "pubDate": "2026-12-18"
   },
