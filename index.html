@@ -181,6 +181,25 @@
   .tier li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:11px;top:8px}
   .note{margin-top:14px;font-size:13px;color:var(--muted);border-left:3px solid var(--accent2);padding-left:12px}
 
+  /* FAQ */
+  .faq{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:760px){.faq{grid-template-columns:1fr}}
+  .faq .qa{background:linear-gradient(140deg,#1821376b,#10162670);border:1px solid var(--line);border-radius:11px;padding:24px;transition:transform .35s var(--ease),border-color .35s}
+  .faq .qa:hover{transform:translateY(-5px);border-color:#aaa2ff4d}
+  .faq .q{font-size:16px;font-weight:600;margin-bottom:9px;color:#e8edfa}
+  .faq .q::before{content:"Q";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#7d72ea22;color:#aaa1ff;font-size:12px;font-weight:700;margin-right:9px}
+  .faq .a{color:#8f9bb3;font-size:13px;line-height:1.9;padding-left:31px}
+
+  /* 路线图 */
+  .roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:760px){.roadmap{grid-template-columns:1fr}}
+  .roadmap .rm{background:linear-gradient(140deg,#1821376b,#10162670);border:1px solid var(--line);border-radius:11px;padding:28px;transition:transform .35s var(--ease),border-color .35s}
+  .roadmap .rm:hover{transform:translateY(-5px);border-color:#aaa2ff4d}
+  .roadmap .rm-step{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.15em;font-family:ui-monospace,monospace}
+  .roadmap .rm h3{margin:10px 0 6px;font-size:18px}
+  .roadmap .rm p{color:#8f9bb3;font-size:12px;line-height:1.95}
+  .roadmap-foot{margin-top:22px;font-size:12.5px;color:var(--muted)}
+
   /* 社群 */
   .groups-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
   @media(max-width:760px){.groups-grid{grid-template-columns:1fr}}
@@ -403,12 +422,133 @@
   </div>
 </section>
 
-<!-- ===== 当前版本 ===== -->
+<!-- ===== 使用亮点细节 ===== -->
+<section id="highlights">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="sec-tag">05 / HIGHLIGHTS</div>
+        <h2>上手之后，<span class="grad" style="display:inline">这些细节顺手。</span></h2>
+      </div>
+      <p class="sec-side">围绕日常开玩整理的常用细节，版本、账号、模组和实例都在一处安排。</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature" data-reveal style="--delay:0ms">
+        <span class="f-num">01</span>
+        <div class="f-ico">🧱</div>
+        <h3>实例隔离，互不干扰</h3>
+        <p>每个版本与整合包各自独立，存档、配置、截图分开存放，不同玩法之间不会串扰。</p>
+      </div>
+      <div class="feature" data-reveal style="--delay:90ms">
+        <span class="f-num">02</span>
+        <div class="f-ico">🪪</div>
+        <h3>账号方式灵活</h3>
+        <p>支持离线登录，也可接入外置皮肤站与正版登录，皮肤、披风可在启动器内预览。</p>
+      </div>
+      <div class="feature" data-reveal style="--delay:180ms">
+        <span class="f-num">03</span>
+        <div class="f-ico">☕</div>
+        <h3>Java 与内存可调</h3>
+        <p>自动探测已安装的 Java，JVM 内存、GC 预设可一键调整，按机器情况留出合适性能。</p>
+      </div>
+      <div class="feature" data-reveal style="--delay:0ms">
+        <span class="f-num">04</span>
+        <div class="f-ico">🛠</div>
+        <h3>一键体检修复</h3>
+        <p>常见问题一键修复、崩溃自动落盘便于排查，启动遇到状况也能较快回到世界。</p>
+      </div>
+      <div class="feature" data-reveal style="--delay:90ms">
+        <span class="f-num">05</span>
+        <div class="f-ico">📦</div>
+        <h3>模组资源随手整理</h3>
+        <p>发现模组、资源包与光影，按整合包归类，每一种新玩法都有自己的存放位置。</p>
+      </div>
+      <div class="feature" data-reveal style="--delay:180ms">
+        <span class="f-num">06</span>
+        <div class="f-ico">🖼</div>
+        <h3>存档截图集中管理</h3>
+        <p>实例、存档、截图集中收纳，找历史世界与精彩画面不用翻遍系统目录。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 常见问题 ===== -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="sec-tag">06 / FAQ</div>
+        <h2>常见问题，<span class="grad" style="display:inline">先答一轮。</span></h2>
+      </div>
+      <p class="sec-side">初次使用最常问的几个问题，这里先集中说明。</p>
+    </div>
+    <div class="faq">
+      <div class="qa" data-reveal style="--delay:0ms">
+        <div class="q">启动器收费吗？</div>
+        <div class="a">启动器本身永久免费使用。Minecraft 游戏以及第三方模组、资源等内容，遵循各自的购买与使用许可。</div>
+      </div>
+      <div class="qa" data-reveal style="--delay:90ms">
+        <div class="q">一定要正版账号吗？</div>
+        <div class="a">不强制，支持离线登录；外置皮肤站登录、正版登录也可以按需要接入，皮肤披风支持预览。</div>
+      </div>
+      <div class="qa" data-reveal style="--delay:0ms">
+        <div class="q">支持哪些加载器？</div>
+        <div class="a">界面与管理覆盖 Fabric / Forge / NeoForge / Quilt 生态，按所选版本准备对应加载器即可。</div>
+      </div>
+      <div class="qa" data-reveal style="--delay:90ms">
+        <div class="q">Java 环境怎么解决？</div>
+        <div class="a">首次启动按提示安装 Java；启动器会自动探测本机已安装的 Java 与运行环境，无需手动翻目录。</div>
+      </div>
+      <div class="qa" data-reveal style="--delay:0ms">
+        <div class="q">不同整合包的存档会混在一起吗？</div>
+        <div class="a">不会。实例各自独立，存档、配置互不冲突，不同版本与整合包可以安心分开玩。</div>
+      </div>
+      <div class="qa" data-reveal style="--delay:90ms">
+        <div class="q">联机该怎么玩？</div>
+        <div class="a">本地一键开服、局域网开房、服务器列表集中管理；跨网联机与共享节点正在逐步接入，后续版本会持续完善。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 后续计划 ===== -->
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div>
+        <div class="sec-tag">07 / ROADMAP</div>
+        <h2>接下来，<span class="grad" style="display:inline">还在打磨。</span></h2>
+      </div>
+      <p class="sec-side">下面是正在推进的方向，具体内容以实际发布版本为准。</p>
+    </div>
+    <div class="roadmap">
+      <div class="rm" data-reveal style="--delay:0ms">
+        <div class="rm-step">PLAN 1</div>
+        <h3>体验继续打磨</h3>
+        <p>继续优化弹窗速度、界面动画与启动稳定性，认真对待群内每一条反馈，把常用流程做得更顺手。</p>
+      </div>
+      <div class="rm" data-reveal style="--delay:120ms">
+        <div class="rm-step">PLAN 2</div>
+        <h3>联机逐步完善</h3>
+        <p>推进跨网联机与共享节点，减少和朋友进同一世界的门槛，让开房、加入、一起冒险更顺畅。</p>
+      </div>
+      <div class="rm" data-reveal style="--delay:240ms">
+        <div class="rm-step">PLAN 3</div>
+        <h3>自研内容扩充</h3>
+        <p>持续完善圣剑连招演出、特效与助手能力，补充更多自研玩法，让单机与自建私服都有新内容可玩。</p>
+      </div>
+    </div>
+    <p class="roadmap-foot" data-reveal>以上为规划方向，功能以实际版本为准；欢迎在官方群里提建议，一起把启动器做好。</p>
+  </div>
+</section>
+
+<!-- ===== 版本分档 ===== -->
 <section id="tiers">
   <div class="wrap">
     <div class="sec-head" data-reveal>
       <div>
-        <div class="sec-tag">05 / EDITION</div>
+        <div class="sec-tag">08 / EDITION</div>
         <h2>当前版本：<span class="grad" style="display:inline">全能版便携包。</span></h2>
       </div>
       <p class="sec-side">功能齐全的单一版本，解压后即可运行，无需额外安装。</p>
@@ -431,7 +571,7 @@
   <div class="wrap">
     <div class="sec-head" data-reveal>
       <div>
-        <div class="sec-tag">06 / COMMUNITY</div>
+        <div class="sec-tag">09 / COMMUNITY</div>
         <h2>有问题，<span class="grad" style="display:inline">来群里找我们。</span></h2>
       </div>
       <p class="sec-side">后续更新通知、问题反馈与联机交流都在官方社群。</p>
@@ -459,7 +599,7 @@
         <div class="promise-sym">∞</div>
       </div>
       <div>
-        <div class="sec-tag">07 / FREE FOREVER</div>
+        <div class="sec-tag">10 / FREE FOREVER</div>
         <h2>永久免费，<span class="grad" style="display:inline">说到做到。</span></h2>
         <ul>
           <li><span class="ok">✓</span>启动器本身永久免费使用</li>
@@ -480,7 +620,7 @@
       <h2>你的下一个世界，<br>从这里开始。</h2>
       <p class="sec-side">最新安装包在 GitHub Releases 提供，面向 Windows 10 / 11 64 位；进入 Releases 即可下载最新版。</p>
       <div class="channels">
-        <a class="btn btn-primary" href="https://github.com/lsxhl/xiaofang-launcher/releases/latest" target="_blank" rel="noopener">下载最新版（GitHub Releases）</a>
+        <a class="btn btn-primary" href="https://github.com/lsxhl/xiaofang-launcher/releases/latest" target="_blank" rel="noopener">下载最新版</a>
         <a class="btn btn-secondary" href="https://github.com/lsxhl/xiaofang-launcher" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
       </div>
       <div class="merge-note">
