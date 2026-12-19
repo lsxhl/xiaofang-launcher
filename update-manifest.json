@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "0.1.1",
-    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v0.1.1/xiaofang-launcher-0.1.1-win10-x64.zip",
-    "notes": "小方块启动器 0.1.1 正式版：版本、账号、模组、实例一站式管理，内置极光圣剑等自研内容。",
-    "pubDate": "2026-12-18"
+    "version": "1.1.2",
+    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v1.1.2/xiaofang-launcher-1.1.2-win10-x64.zip",
+    "notes": "小方块启动器 1.1.2 正式版：修复 LittleSkin 外置登录后账号信息文字溢出；版本设置弹窗先出壳再回填，打开更快，补入场动画与 Java 列表缓存；下载条目只留启动/下载，去掉删本地/备份/历史/目录按钮，进度收进悬浮球，下载完成自动收起；上调下载并发与分片加速。版本、账号、模组、实例一站式管理。",
+    "pubDate": "2026-12-19"
   },
   "dev": {
-    "version": "0.1.1-dev",
+    "version": "1.1.2-dev",
     "url": "https://github.com/lsxhl/xiaofang-launcher/releases",
     "notes": "开发版，供内测反馈，功能可能不稳定。",
-    "pubDate": "2026-12-18"
+    "pubDate": "2026-12-19"
   }
 }
