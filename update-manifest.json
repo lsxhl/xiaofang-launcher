@@ -1,14 +1,41 @@
 {
   "stable": {
-    "version": "1.1.2",
-    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v1.1.2/xiaofang-launcher-1.1.2-win10-x64.zip",
-    "notes": "小方块启动器 1.1.2 正式版：修复 LittleSkin 外置登录后账号信息文字溢出；版本设置弹窗先出壳再回填，打开更快，补入场动画与 Java 列表缓存；下载条目只留启动/下载，去掉删本地/备份/历史/目录按钮，进度收进悬浮球，下载完成自动收起；上调下载并发与分片加速。版本、账号、模组、实例一站式管理。",
-    "pubDate": "2026-12-19"
+    "version": "1.1.5",
+    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v1.1.5/xiaofang-launcher-1.1.5-win10-x64.zip",
+    "sha256": "32a6bd159219a786247470c265f5725043d441d22161c2053a761838c6a3b132",
+    "size": 172876541,
+    "notes": [
+      {
+        "title": "联机",
+        "items": [
+          "联机页保留「我要当房主 / 我要当游客」两个入口，点进去才展开对应内容；联机方式下拉常驻顶部。",
+          "房主侧按进程 PID 定位游戏目录，自动识别正在运行的游戏与存档，显示是否已开放局域网与端口。",
+          "「打开局域网联机」改为抓游戏窗口切前台后发送 /publish，失败自动重试，切不到前台会明确提示。",
+          "端口识别补齐 26.3 实际日志格式；联机页每 5 秒自动复检，手动开局域网后端口自动显示。",
+          "同 WiFi 好友只填端口即自动发现房主；异地填 IP:端口；一键同步房主版本与全部模组（逐包 sha256 校验）并写入服务器列表。"
+        ]
+      },
+      {
+        "title": "下载与启动",
+        "items": [
+          "修复启动失败 EBUSY/EPERM：本地已完整的库文件不再重下，被游戏占用的文件不再强删。",
+          "版本设置 → 模组页新增「下载新模组」「打开 mods 文件夹」，下载自动跳转下载页模组分区并按该实例版本/加载器筛好，装进该实例 mods。"
+        ]
+      },
+      {
+        "title": "已知限制",
+        "items": [
+          "跨省/异地联机仍依赖第三方组网（樱花 / Tailscale / ZeroTier 等），未内置中继。",
+          "真实第二台设备进服尚未由本人验收。"
+        ]
+      }
+    ],
+    "pubDate": "2026-12-28"
   },
   "dev": {
-    "version": "1.1.2-dev",
+    "version": "1.1.5-dev",
     "url": "https://github.com/lsxhl/xiaofang-launcher/releases",
     "notes": "开发版，供内测反馈，功能可能不稳定。",
-    "pubDate": "2026-12-19"
+    "pubDate": "2026-12-28"
   }
 }
