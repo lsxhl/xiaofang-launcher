@@ -1,42 +1,31 @@
 {
   "stable": {
-    "version": "1.1.6",
-    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v1.1.6/xiaofang-launcher-1.1.6-win10-x64.zip",
-    "sha256": "5e69084a0b6ee58f25efb327e3ee1559e563deb68913473edef2f4693b75855d",
-    "size": 190993379,
+    "version": "1.1.7",
+    "url": "https://github.com/lsxhl/xiaofang-launcher/releases/download/v1.1.7/xiaofang-launcher-1.1.7-win10-x64.zip",
+    "sha256": "237f8c175da871fbe2a7b902ffbfae2de79b9fa29c4cff916b6f52b3fba525ca",
+    "size": 192113053,
     "notes": [
       {
-        "title": "联机（真机跑通）",
+        "title": "联机与外网通道（修复）",
         "items": [
-          "「打开局域网联机」改走内置联机助手模组，在存档里直接开局域网，1 秒内回显端口，再点一次就关，来回开关都正常。",
-          "端口只认游戏真实监听的端口，关掉后不再残留旧端口。",
-          "外网联机真接通：启动器自带 frpc，樱花 SakuraFrp 粘一次隧道配置就能一键开/关，本地端口自动改成这一局的真实端口，并回显好友要填的地址。",
-          "新增 cpolar、Tailscale、ZeroTier、花生壳四种通道；花生壳不暴露公网地址，把它显示的地址粘回来就能复制/加服。",
-          "小方块极速联机：内置 EasyTier 组网，双方填同一「房间名 密码」进同一虚拟内网，第一次各点一次「管理员开通」。"
+          "外网联机通道（樱花 frp / cpolar / Tailscale / ZeroTier / EasyTier 极速联机）稳定性修复：反复开/关隧道、切换通道更稳。",
+          "联机地址的获取与回显更准，端口变化后自动同步到当前这一局。"
         ]
       },
       {
         "title": "其它",
         "items": [
-          "版本设置 → 模组页的「下载新模组」会跳到下载页并按该实例版本/加载器筛好，直接装进对应 mods。",
-          "联机页仍只有「我要当房主 / 我要当游客」两个入口，点进去才展开。"
-        ]
-      },
-      {
-        "title": "已知限制",
-        "items": [
-          "樱花 / cpolar 需要你自己的账号隧道，frp 服务器用配置里那一台。",
-          "花生壳没有命令行取地址，需要手动粘回公网地址。",
-          "跨网真机进服仍需你自己用第二台电脑验一次（本机第二客户端渲染环境坏了）。"
+          "界面小问题修正，整体稳定性改进。",
+          "1.1.6 的「内置联机助手开局域网」「一档两用安装引导」等功能保持不变。"
         ]
       }
     ],
-    "pubDate": "2026-12-29"
+    "pubDate": "2027-01-01"
   },
   "dev": {
-    "version": "1.1.6-dev",
+    "version": "1.1.7-dev",
     "url": "https://github.com/lsxhl/xiaofang-launcher/releases",
     "notes": "开发版，供内测反馈，功能可能不稳定。",
-    "pubDate": "2026-12-29"
+    "pubDate": "2027-01-01"
   }
 }
